@@ -1,6 +1,7 @@
 # URL Shortener
 
 A simple URL shortener web application built with **Laravel 11**, **MySQL 8**, and **Nginx**, fully containerised with **Docker**.
+<img width="1861" height="870" alt="Screenshot 2026-03-11 230305" src="https://github.com/user-attachments/assets/a2e382b3-d168-4988-99e7-ecd4e63b96d2" />
 
 ## Requirements
 
